@@ -1,7 +1,27 @@
 [
   {
+    "type": "box64ec",
+    "name": "box64ec-0.4.5-2",
+    "remoteUrl": "https://github.com/Tux-And-Wine/wfp-winfusion/releases/download/box64ec/box64ec-0.4.5-2.wfp"
+  },
+  {
+    "type": "dxvk",
+    "name": "dxvk-2.6.2",
+    "remoteUrl": "https://github.com/Tux-And-Wine/wfp-winfusion/releases/download/dxvk/dxvk-2.6.2.wfp"
+  },
+  {
     "type": "dxvk",
     "name": "dxvk-2.7.1",
     "remoteUrl": "https://github.com/Tux-And-Wine/wfp-winfusion/releases/download/dxvk/dxvk-2.7.1.wfp"
+  },
+  {
+    "type": "dxvk",
+    "name": "dxvk-3.2.1",
+    "remoteUrl": "https://github.com/Tux-And-Wine/wfp-winfusion/releases/download/dxvk/dxvk-3.2.1.wfp"
+  },
+  {
+    "type": "wowbox64",
+    "name": "wowbox64-0.4.5-2",
+    "remoteUrl": "https://github.com/Tux-And-Wine/wfp-winfusion/releases/download/wowbox64/wowbox64-0.4.5-2.wfp"
   }
 ]
